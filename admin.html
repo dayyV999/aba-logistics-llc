@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABA Logistics | Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="wrap" style="max-width: 500px; padding-top: 100px;">
+    <h1>ABA Logistics</h1>
+    <p class="sub">Administrator Portal</p>
+
+    <form id="adminLogin">
+      <label for="adminEmail">Email Address</label>
+      <input type="email" id="adminEmail" required>
+
+      <label for="adminPassword">Password</label>
+      <input type="password" id="adminPassword" required>
+
+      <button class="btn" type="submit">Sign In</button>
+      <p id="adminMessage" role="status"></p>
+    </form>
+
+    <section id="adminDashboard" hidden>
+  <h2>Dashboard</h2>
+  <p>Welcome to ABA Logistics administration.</p>
+
+<div id="inquiryManagement">
+  <h3>Customer Inquiries</h3>
+  <p>Manage incoming quote requests below.</p>
+  <div id="inquiryList">Loading inquiries...</div>
+</div>
+
+  <div id="reviewManagement">
+    <h3>Customer Reviews</h3>
+    <div id="pendingReviews"></div>
+  </div>
+
+  <button class="btn" id="adminLogout" type="button">Sign Out</button>
+</section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

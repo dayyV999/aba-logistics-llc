@@ -4,142 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ABA Logistics LLC | Construction Logistics</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#e4e1da; --panel:#d6d2c9; --ink:#1e2226; --muted:#555b61; --line:#b9b4a9;
-  --yellow:#f2b705; --steel:#34505f; --on-yellow:#1e2226;
-  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
-  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#1c2023;--panel:#262b2f;--ink:#ebe8e1;--muted:#a3a8ad;--line:#3a4046;--steel:#8fb0c2;color-scheme:dark}
-}
-:root[data-theme="dark"]{--bg:#1c2023;--panel:#262b2f;--ink:#ebe8e1;--muted:#a3a8ad;--line:#3a4046;--steel:#8fb0c2;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.brand{font:800 1.6rem/1 var(--display);letter-spacing:.02em;text-decoration:none}
-.brand span{color:var(--steel);font-weight:600}
-nav a{margin-left:24px;text-decoration:none;font-weight:500}
-nav a:hover{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px}
-@media(max-width:640px){nav a:not(.btn-nav){display:none}}
-.btn{display:inline-block;background:var(--yellow);color:var(--on-yellow);font:700 1.05rem/1 var(--body);padding:16px 26px;text-decoration:none;border:2px solid var(--ink);border-radius:2px;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
-.btn.ghost{background:transparent;color:var(--ink)}
-.hero{padding:56px 0 72px}
-.hero h1{font:800 clamp(3.4rem,11vw,8.4rem)/.88 var(--display);letter-spacing:-.01em;margin:0 0 28px;text-transform:uppercase;max-width:11ch}
-.hero p.lead{max-width:56ch;font-size:1.2rem;color:var(--muted);margin:0 0 32px}
-.hero .actions{display:flex;gap:16px;flex-wrap:wrap}
-.hazard{height:28px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 22px,#1e2226 22px 44px)}
-section{padding:80px 0}
-h2{font:700 clamp(2.2rem,5vw,3.4rem)/1 var(--display);margin:0 0 12px;text-transform:uppercase}
-.sub{color:var(--muted);max-width:60ch;margin:0 0 44px}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;border-top:3px solid var(--ink)}
-.svc{padding:28px 28px 32px 0;border-bottom:1px solid var(--line)}
-.svc h3{font:700 1.7rem/1.1 var(--display);margin:0 0 8px}
-.svc p{margin:0;color:var(--muted)}
-.band{background:var(--panel)}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;counter-reset:s}
-.steps li{counter-increment:s;padding:24px 24px 24px 0;border-top:6px solid var(--steel);position:relative}
-.steps li::before{content:"Step " counter(s);font:600 .95rem var(--body);color:var(--steel);display:block;margin-bottom:6px}
-.steps h3{font:700 1.6rem/1.1 var(--display);margin:0 0 6px}
-.steps p{margin:0;color:var(--muted)}
-.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
-.who h3{font:700 1.5rem var(--display);margin:0 0 6px}
-.who p{margin:0;color:var(--muted)}
-.contact{background:var(--ink);color:var(--bg)}
-:root[data-theme="dark"] .contact{background:#0f1214;color:#ebe8e1}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact{background:#0f1214;color:#ebe8e1}}
-.contact h2{color:var(--yellow)}
-.contact .sub{color:inherit;opacity:.8}
-.contact .btn{border-color:var(--yellow);box-shadow:4px 4px 0 var(--yellow)}
-.contact .btn:hover{box-shadow:2px 2px 0 var(--yellow)}
-.contact dl{margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
-.contact dt{font-weight:600;opacity:.7;font-size:.95rem}
-.contact dd{margin:4px 0 0;font:600 1.35rem var(--display)}
-footer{padding:28px 0;color:var(--muted);font-size:.95rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
-.stat{border-left:6px solid var(--yellow);padding-left:20px}
-.stat .num{font:800 clamp(3.6rem,9vw,6.4rem)/.9 var(--display);font-variant-numeric:tabular-nums}
-.stat .lbl{margin-top:8px;color:var(--muted);font-weight:500}
-.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:start}
-.rev-list{display:grid;gap:16px}
-.rev{background:var(--bg);border:2px solid var(--ink);padding:20px 22px;border-radius:2px}
-.rev .stars{color:var(--yellow);-webkit-text-stroke:1px var(--ink);font-size:1.3rem;letter-spacing:2px}
-.rev p{margin:8px 0 10px}
-.rev .who-n{font-weight:600;color:var(--muted);font-size:.95rem}
-.empty{color:var(--muted);border:2px dashed var(--line);padding:24px;margin:0}
-.rev-form{background:var(--bg);border:2px solid var(--ink);padding:24px;border-radius:2px;box-shadow:6px 6px 0 var(--ink)}
-.rev-form h3{font:700 1.7rem var(--display);margin:0 0 14px}
-.rev-form label{display:block;font-weight:600;margin:14px 0 6px}
-.rev-form input,.rev-form textarea{width:100%;font:inherit;color:var(--ink);background:var(--panel);border:2px solid var(--ink);border-radius:2px;padding:12px}
-.rev-form textarea{min-height:120px;resize:vertical}
-.pick{display:flex;gap:4px}
-.pick button{font-size:2rem;line-height:1;background:none;border:0;cursor:pointer;color:var(--line);padding:2px 4px;transition:transform .12s,color .12s}
-.pick button.on{color:var(--yellow);-webkit-text-stroke:1px var(--ink)}
-.pick button:hover{transform:scale(1.2)}
-.rev-form .btn{margin-top:20px;cursor:pointer;width:100%;text-align:center}
-.rev-status{margin:12px 0 0;min-height:1.4em;font-weight:500}
-.rev-note{color:var(--muted);font-size:.95rem;margin:14px 0 0}
-/* motion */
-.hero h1 span{display:inline-block;opacity:0;transform:translateY(60px) rotate(2deg);animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.14s + .1s)}
-.hero .lead,.hero .actions{opacity:0;animation:rise .8s ease forwards;animation-delay:1s}
-.hero .actions{animation-delay:1.15s}
-@keyframes rise{to{opacity:1;transform:none}}
-.scene{width:100%;height:auto;display:block;color:var(--ink);margin-top:-8px}
-.scene .draw{fill:none;stroke:currentColor;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease forwards;animation-delay:calc(var(--d)*1s + .6s)}
-@keyframes draw{to{stroke-dashoffset:0}}
-.scene .road{fill:#2b2f34}
-.scene .lane{stroke:var(--yellow);stroke-width:4;stroke-dasharray:26 22;animation:lane .8s linear infinite}
-@keyframes lane{to{stroke-dashoffset:-48}}
-.truck{animation:drive 15s linear infinite}
-.truck.t2{animation-duration:23s;animation-delay:-9s}
-.truck.t3{animation-duration:19s;animation-delay:-3s}
-@keyframes drive{from{transform:translateX(-220px)}to{transform:translateX(1320px)}}
-.truck .bob{animation:bob .35s ease-in-out infinite alternate}
-@keyframes bob{to{transform:translateY(-1.5px)}}
-.jib{transform-origin:1000px 30px;animation:sway 7s ease-in-out infinite alternate}
-@keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
-.load{transform-origin:930px 30px;animation:swing 3.2s ease-in-out infinite alternate}
-@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
-.hazard{position:relative;overflow:hidden;background:none}
-.hazard::before{content:"";position:absolute;inset:0 -70px 0 0;background:repeating-linear-gradient(-45deg,var(--yellow) 0 22px,#1e2226 22px 44px);animation:hz 1.4s linear infinite}
-@keyframes hz{to{transform:translateX(-62.2px)}}
-.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:14px 0}
-.marquee .track{display:flex;width:max-content;animation:slide 34s linear infinite}
-.marquee span{font:700 1.7rem/1 var(--display);text-transform:uppercase;padding-right:40px;display:flex;align-items:center;gap:40px;white-space:nowrap}
-.marquee span::after{content:"";width:14px;height:14px;background:var(--yellow);transform:rotate(45deg)}
-@keyframes slide{to{transform:translateX(-50%)}}
-.js .rv{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-.steps li::after{content:"";position:absolute;top:-6px;left:0;height:6px;width:100%;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform 1s .25s}
-.steps li.in::after{transform:scaleX(1)}
-.btn.pulse{animation:pulse 2.6s ease-in-out 2.2s infinite}
-@keyframes pulse{0%,100%{box-shadow:4px 4px 0 var(--ink)}50%{box-shadow:7px 7px 0 var(--ink)}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.hero h1 span,.hero .lead,.hero .actions{opacity:1;transform:none}.scene .draw{stroke-dashoffset:0}.js .rv{opacity:1;transform:none}.steps li::after{transform:scaleX(1)}.truck.t1{transform:translateX(200px)}.truck.t2{transform:translateX(700px)}.truck.t3{transform:translateX(1000px)}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#top">ABA <span>Logistics LLC</span></a>
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#process">How we work</a>
-      <a href="#who">Who we serve</a>
-      <a href="#reviews">Reviews</a>
-      <a class="btn-nav" href="#contact">Get a quote</a>
-    </nav>
+    <button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mainNav">
+  ☰
+</button>
+
+<nav id="mainNav" aria-label="Main navigation">
+  <a href="#top">Home</a>
+  <a href="#results">Our Results</a>
+  <a href="#services">Services</a>
+  <a href="#process">How We Work</a>
+  <a href="#who">Who We Serve</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <a class="btn-nav" href="#contact">Request a Quote</a>
+</nav>
   </header>
   <main id="top">
     <div class="hero">
@@ -253,93 +145,66 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <section id="contact" class="contact">
   <div class="wrap">
     <h2>Tell us what needs to move</h2>
-    <p class="sub">Send the site address, what you’re moving and your target date. We’ll reply with a quote.</p>
-    <a class="btn" href="mailto:info@abalogistics.com?subject=Quote%20request">Email a quote request</a>
-    <dl>
-      <div><dt>Phone</dt><dd>(000) 000-0000</dd></div>
-      <div><dt>Email</dt><dd>info@abalogistics.com</dd></div>
-      <div><dt>Service area</dt><dd>Add your counties or states</dd></div>
-    </dl>
+    <p class="sub">
+      Share your project details below. Our team will review your request.
+    </p>
+
+    <form id="quoteForm">
+      <div class="form-group">
+        <label for="customerName">Full Name</label>
+        <input type="text" id="customerName" name="name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="customerEmail">Email Address</label>
+        <input type="email" id="customerEmail" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="customerPhone">Phone Number</label>
+        <input type="tel" id="customerPhone" name="phone" placeholder="Your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="serviceType">Service Needed</label>
+        <select id="serviceType" name="service" required>
+          <option value="">Select a service</option>
+          <option>Materials Delivery</option>
+          <option>Equipment Hauling</option>
+          <option>Jobsite Staging</option>
+          <option>Debris and Haul-Off</option>
+          <option>Dispatch and Scheduling</option>
+          <option>Project Logistics Planning</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="projectAddress">Jobsite Address</label>
+        <input type="text" id="projectAddress" name="address" placeholder="Project location">
+      </div>
+
+      <div class="form-group">
+        <label for="targetDate">Target Date</label>
+        <input type="date" id="targetDate" name="date">
+      </div>
+
+      <div class="form-group">
+        <label for="projectDetails">Project Details</label>
+        <textarea id="projectDetails" name="details" rows="5" placeholder="Tell us what you need moved..." required></textarea>
+      </div>
+
+      <button class="btn" type="submit">Submit Quote Request</button>
+      <p id="formMessage" role="status"></p>
+      <p id="inquiryReference" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap"><span>© 2026 ABA Logistics LLC</span><span>Construction logistics</span></div>
 </footer>
-<script>
-(function(){
-  var els=document.querySelectorAll('section h2,.sub,.svc,.steps li,.who>div,.contact dl>div,.contact .btn');
-  if(!('IntersectionObserver' in window)){return;}
-  document.documentElement.classList.add('js');
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
-  },{threshold:.15,rootMargin:'0px 0px -6% 0px'});
-  els.forEach(function(el,i){
-    el.classList.add('rv');
-    var sib=Array.prototype.indexOf.call(el.parentNode.children,el);
-    el.style.transitionDelay=(Math.min(sib,5)*0.09)+'s';
-    io.observe(el);
-  });
-})();
-</script>
-<script>
-(function(){
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var nums=document.querySelectorAll('[data-count]');
-  if(!reduce && 'IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){
-      if(!e.isIntersecting)return; io.unobserve(e.target);
-      var el=e.target,end=+el.getAttribute('data-count'),t0=null,dur=1900;
-      function tick(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1),k=1-Math.pow(1-p,3);
-        el.textContent=Math.round(end*k).toLocaleString('en-US');if(p<1)requestAnimationFrame(tick);}
-      el.textContent='0';requestAnimationFrame(tick);
-    });},{threshold:.6});
-    nums.forEach(function(n){io.observe(n);});
-  }
-  var MAIL='mailto:info@abalogistics.com?subject=Review%20for%20ABA%20Logistics';
-  var list=document.getElementById('revList'),empty=document.getElementById('revEmpty');
-  var pick=document.getElementById('rvPick'),status=document.getElementById('rvStatus'),note=document.getElementById('rvNote');
-  var rating=0,btns=[];
-  for(var i=1;i<=5;i++){(function(n){var b=document.createElement('button');b.type='button';b.textContent='\u2605';
-    b.setAttribute('aria-label',n+(n===1?' star':' stars'));b.addEventListener('click',function(){rating=n;
-      btns.forEach(function(x,j){x.classList.toggle('on',j<n);});});pick.appendChild(b);btns.push(b);})(i);}
-  function mailFallback(msg){
-    status.textContent=msg;note.textContent='';
-    var a=document.createElement('a');a.href=MAIL;a.textContent='Email your review instead';a.style.fontWeight='600';note.appendChild(a);
-  }
-  function render(docs){
-    var items=docs.map(function(d){return d.data();}).filter(Boolean)
-      .sort(function(a,b){return (b.createdAt||0)-(a.createdAt||0);});
-    list.textContent='';
-    if(!items.length){list.appendChild(empty);return;}
-    items.forEach(function(r){
-      var c=document.createElement('div');c.className='rev';
-      var s=document.createElement('div');s.className='stars';var n=Math.max(0,Math.min(5,+r.rating||0));
-      s.textContent='\u2605'.repeat(n)+'\u2606'.repeat(5-n);s.setAttribute('aria-label',n+' out of 5 stars');
-      var p=document.createElement('p');p.textContent=String(r.text||'');
-      var w=document.createElement('div');w.className='who-n';w.textContent=String(r.name||'Anonymous');
-      c.appendChild(s);c.appendChild(p);c.appendChild(w);list.appendChild(c);
-    });
-  }
-  var db=null,user=null,uid=null;
-  (async function(){
-    try{ if(window.claude){db=await claude.use('db');user=await claude.use('user');} }catch(e){}
-    if(!db||!user){mailFallback('');note.textContent='';var a=document.createElement('a');a.href=MAIL;a.textContent='Email us your review';a.style.fontWeight='600';note.appendChild(a);return;}
-    try{uid=await user.id();}catch(e){}
-    try{db.collection('reviews').onSnapshot(function(snap){render(snap.docs);},function(){});}catch(e){}
-    note.textContent='Reviews are posted by signed-in visitors.';
-  })();
-  document.getElementById('rvSend').addEventListener('click',async function(){
-    var text=document.getElementById('rvText').value.trim(),name=document.getElementById('rvName').value.trim()||'Anonymous';
-    if(!rating){status.textContent='Choose a star rating.';return;}
-    if(text.length<5){status.textContent='Write a short review first.';return;}
-    if(!db||!uid){mailFallback('Posting isn’t available for you here.');return;}
-    try{
-      await db.collection('reviews').doc(uid).set({name:name.slice(0,60),rating:rating,text:text.slice(0,600),createdAt:Date.now()});
-      status.textContent='Review posted. Thank you!';document.getElementById('rvText').value='';
-    }catch(e){mailFallback('Couldn’t post your review here.');}
-  });
-})();
-</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
 </body>
 </html>
